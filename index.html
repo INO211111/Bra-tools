@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bra tools för dig!</title>
+    <style>
+        /* 2020 minimal style - clean, simple, no emojis, no heavy effects */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f5f5f5;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.5;
+            padding: 40px 20px;
+            color: #111;
+        }
+
+        /* simple container - white card with thin border */
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            padding: 32px 28px;
+        }
+
+        /* header */
+        h1 {
+            font-size: 28px;
+            font-weight: 600;
+            color: #111;
+            margin-bottom: 8px;
+            letter-spacing: -0.2px;
+        }
+
+        .sub {
+            font-size: 14px;
+            color: #666;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 24px;
+        }
+
+        /* simple button list - clean stacked blocks */
+        .buttons-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        /* minimal button style - flat, subtle hover */
+        .btn {
+            display: block;
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 16px 20px;
+            text-decoration: none;
+            color: #111;
+            transition: background 0.15s ease, border-color 0.15s ease;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #f0f0f0;
+            border-color: #bbb;
+        }
+
+        .btn:active {
+            background: #e8e8e8;
+        }
+
+        /* button text styling - no emojis */
+        .btn-title {
+            font-size: 18px;
+            font-weight: 500;
+            margin-bottom: 4px;
+            color: #111;
+        }
+
+        .btn-desc {
+            font-size: 13px;
+            color: #777;
+            line-height: 1.4;
+        }
+
+        /* simple separator */
+        hr {
+            margin: 20px 0 16px;
+            border: none;
+            border-top: 1px solid #eaeaea;
+        }
+
+        .footer {
+            font-size: 12px;
+            color: #888;
+            text-align: center;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Bra tools för dig!</h1>
+    <div class="sub">enkla genvägar · öppnas i ny flik</div>
+
+    <div class="buttons-list">
+        <!-- Flashcard button: Bra Flashcard website lära -->
+        <a href="https://ino211111.github.io/FlashCards/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="btn">
+            <div class="btn-title">Bra Flashcard website lära</div>
+            <div class="btn-desc">Flashcard · repetera & memorera</div>
+        </a>
+
+        <!-- Potatis Transcript button -->
+        <a href="https://clear-recall.lovable.app/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="btn">
+            <div class="btn-title">Potatis Transcript</div>
+            <div class="btn-desc">ren transkription & anteckningar</div>
+        </a>
+
+        <!-- Doulingo Copy button -->
+        <a href="https://polyglot-pathfinder-82.lovable.app/learn" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="btn">
+            <div class="btn-title">Doulingo Copy</div>
+            <div class="btn-desc">språkträning · interaktiv lektion</div>
+        </a>
+
+        <!-- Bowen-gpt remake chatgpt button (new tool) -->
+        <a href="https://ino211111.github.io/BowenGPT/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="btn">
+            <div class="btn-title">Bowen-gpt remake chatgpt</div>
+            <div class="btn-desc">minimal AI-chat · 120B parameter engine</div>
+        </a>
+    </div>
+
+    <hr>
+    <div class="footer">
+        alla verktyg öppnas i ny flik — enkel och ren startsida
+    </div>
+</div>
+
+</body>
+</html>
